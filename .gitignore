@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+
+# Environment variables (API keys)
+.env
+
+# MLflow
+mlflow.db
+mlruns/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Mac
+.DS_Store
+
+# Data — don't push personal resumes
+data/sample_resumes/
+data/sample_jds/
+
+# Output
+output/
