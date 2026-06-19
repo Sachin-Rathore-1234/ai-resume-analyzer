@@ -20,7 +20,7 @@ A production-style **multi-agent resume analysis pipeline** built with LangGraph
 
 ## 🏗️ Architecture
 
-┌──────────────────┐
+
                 │   JD Generator   │  (skipped if JD provided)
                 └────────┬─────────┘
                          ▼
